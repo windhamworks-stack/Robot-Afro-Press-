@@ -1,4 +1,4 @@
-<!DOCTYPE html>  
+<!DOCTYPE html>
 
 <html lang="en">
 
@@ -14,75 +14,25 @@
 
   <style>
 
-    * {
-
-      box-sizing: border-box;
-
-    }
+    * { box-sizing: border-box; }
 
     body {
 
       margin: 0;
 
-      background: #101110;
+      background: #111;
 
-      color: #f1eee8;
+      color: #fff;
 
-      font: 1rem/1.7 system-ui, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
-    }
+      line-height: 1.7;
 
-    main {
-
-      max-width: 920px;
-
-      margin: 0 auto;
-
-      padding: 3rem 1.25rem;
+      text-align: center;
 
     }
 
-    header {
-
-      margin-bottom: 2rem;
-
-    }
-
-    .archive-label {
-
-      margin: 0;
-
-      color: #c9bd99;
-
-      font-size: 0.85rem;
-
-      letter-spacing: 0.1em;
-
-      text-transform: uppercase;
-
-    }
-
-    h1 {
-
-      margin: 0.4rem 0;
-
-      font: bold clamp(2.5rem, 8vw, 5rem)/1.05 Georgia, serif;
-
-    }
-
-    .pronunciation {
-
-      margin: 0;
-
-      color: #d3cbbd;
-
-    }
-
-    figure {
-
-      margin: 0;
-
-    }
+    header { padding: 30px 20px 15px; }
 
     img {
 
@@ -92,39 +42,125 @@
 
       height: auto;
 
-      border-radius: 8px;
+    }
+
+    .logo {
+
+      max-width: 220px;
+
+      margin: 0 auto 25px;
+
+    }
+
+    h1 {
+
+      margin: 0;
+
+      color: #ffd700;
+
+      font-size: clamp(2rem, 7vw, 4.5rem);
+
+      line-height: 1.15;
+
+      letter-spacing: 2px;
+
+    }
+
+    main {
+
+      max-width: 900px;
+
+      margin: 0 auto;
+
+      padding: 20px;
 
     }
 
     .lead-image {
 
-      max-width: 620px;
+      max-width: 640px;
 
-      margin: 0 auto;
-
-    }
-
-    .bio {
-
-      max-width: 65ch;
-
-      margin: 2rem auto 3rem;
-
-      font-size: 1.125rem;
+      margin: 0 auto 24px;
 
     }
 
-    .gallery {
+    .character-file {
+
+      padding: 24px;
+
+      background: #181818;
+
+      border: 1px solid #ffd700;
+
+      border-radius: 8px;
+
+      text-align: left;
+
+      font-size: 1.08rem;
+
+    }
+
+    .character-file p { margin: 0 0 22px; }
+
+    .character-file p:last-child { margin-bottom: 0; }
+
+    .artwork {
 
       display: grid;
 
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      grid-template-columns: 1fr;
 
-      align-items: start;
+      gap: 24px;
 
-            gap: 1.25rem;
+      max-width: 760px;
+
+      margin: 24px auto 0;
 
     }
+
+    .return-button {
+
+      display: inline-block;
+
+      margin: 25px auto 20px;
+
+      padding: 13px 25px;
+
+      color: #fff;
+
+      text-decoration: none;
+
+      border: 1px solid #ffd700;
+
+      border-radius: 6px;
+
+      font-weight: bold;
+
+    }
+
+    .return-button:hover,
+
+    .return-button:focus {
+
+      background: #ffd700;
+
+      color: #111;
+
+    }
+
+    footer {
+
+      padding: 25px 20px;
+
+      border-top: 1px solid #ffd700;
+
+      color: #ffd700;
+
+      font-size: 0.9rem;
+
+    }
+
+    footer a { color: #ffd700; }
 
   </style>
 
@@ -132,75 +168,69 @@
 
 <body>
 
+  <header>
+
+    <a href="/">
+
+      <img class="logo" src="/RAP%20logo.jpg" alt="Robot Afro Press logo">
+
+    </a>
+
+    <h1>TARTHEKON THE UNBOUND</h1>
+
+  </header>
+
   <main>
 
-    <header>
+    <img class="lead-image"
 
-      <p class="archive-label">The RAP Archives / Villains</p>
+         src="Tarthekon%20-%20bio%20pic.jpeg"
 
-      <h1>Tarthekon the Unbound</h1>
+         alt="Tarthekon the Unbound in green armor">
 
-      <p class="pronunciation">TAR-theh-kon</p>
-
-    </header>
-
-    <figure class="lead-image">
-
-      <img src="Tarthekon%20-%20bio%20pic.jpeg" alt="Tarthekon the Unbound in green armor">
-
-    </figure>
-
-    <section class="bio" aria-label="Biography">
+    <article class="character-file" aria-label="Tarthekon biography">
 
       <p><strong>Tartarus had room for every Titan it had ever swallowed. It had a way out for one.</strong></p>
 
-      <p>The Titans held a tournament to decide who would take it. Tarthekon fought his way through his own kind and earned his freedom. Then he had to walk through the opening alone. His family was still on the other side.</p>
+      <p>The Titans held a tournament to decide who would take it. Tarthekon fought his way through his own kind and earned his freedom. His family was still on the other side when he walked out.</p>
 
-      <p>Now the Titan known as the Unbound is amassing an arsenal of divine relics. Every weapon he claims puts more of the gods’ power in his hands. And when his path crosses Ikenna’s, the son of Zeus will have to face a Titan who knows exactly what it costs to leave his family behind.</p>
+      <p>Now Tarthekon is amassing an arsenal of divine relics. Every weapon he claims puts more of the gods’ power in his hands and brings him closer to a reckoning with Ikenna, the son of Zeus.</p>
 
-    </section>
+    </article>
 
-    <section aria-labelledby="gallery-heading">
+    <div class="artwork">
 
-      <h2 id="gallery-heading">Gallery</h2>
+      <img src="Tarthekon%20-%20Prometheus%20blast.jpeg"
 
-      <div class="gallery">
+           alt="Tarthekon unleashes the Prometheus blast"
 
-        <figure>
+           loading="lazy">
 
-          <img src="Tarthekon%20-%20Prometheus%20blast.jpeg" alt="Tarthekon unleashes the Prometheus blast" loading="lazy">
+      <img src="%20Tarthekon%20-%20tentacle%20rising%20.jpeg"
 
-          <figcaption>Prometheus Blast</figcaption>
+           alt="A massive tentacle erupts behind Tarthekon"
 
-        </figure>
+           loading="lazy">
 
-        <figure>
+      <img src="Tarthekon%20Original%20pic%20.jpeg"
 
-          <img src="%20Tarthekon%20-%20tentacle%20rising%20.jpeg" alt="A massive tentacle erupts behind Tarthekon" loading="lazy">
+           alt="Original hand-drawn artwork of Tarthekon"
 
-          <figcaption>Tentacle Rising</figcaption>
+           loading="lazy">
 
-        </figure>
+    </div>
 
-        <figure>
-
-          <img src="Tarthekon%20Original%20pic%20.jpeg" alt="The original hand-drawn Tarthekon design" loading="lazy">
-
-          <figcaption>Original Artwork</figcaption>
-
-        </figure>
-
-      </div>
-
-    </section>
-
-    <footer>
-
-      <p>Robot Afro Press, 2026 All rights reserved.</p>
-
-    </footer>
+    <a class="return-button" href="/archives/">RETURN TO THE RAP ARCHIVES</a>
 
   </main>
+
+  <footer>
+
+    <p>© 2026 Robot Afro Press. All rights reserved.</p>
+
+    <p><a href="/terms.html">Terms of Use</a></p>
+
+  </footer>
 
 </body>
 
