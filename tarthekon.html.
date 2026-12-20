@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!DOCTYPE html> 
 
 <html lang="en">
 
@@ -122,4 +122,86 @@
 
       align-items: start;
 
-      gap: 1
+            gap: 1.25rem;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <main>
+
+    <header>
+
+      <p class="archive-label">The RAP Archives / Villains</p>
+
+      <h1>Tarthekon the Unbound</h1>
+
+      <p class="pronunciation">TAR-theh-kon</p>
+
+    </header>
+
+    <figure class="lead-image">
+
+      <img src="Tarthekon%20-%20bio%20pic.jpeg" alt="Tarthekon the Unbound in green armor">
+
+    </figure>
+
+    <section class="bio" aria-label="Biography">
+
+      <p><strong>Tartarus had room for every Titan it had ever swallowed. It had a way out for one.</strong></p>
+
+      <p>The Titans held a tournament to decide who would take it. Tarthekon fought his way through his own kind and earned his freedom. Then he had to walk through the opening alone. His family was still on the other side.</p>
+
+      <p>Now the Titan known as the Unbound is amassing an arsenal of divine relics. Every weapon he claims puts more of the gods’ power in his hands. And when his path crosses Ikenna’s, the son of Zeus will have to face a Titan who knows exactly what it costs to leave his family behind.</p>
+
+    </section>
+
+    <section aria-labelledby="gallery-heading">
+
+      <h2 id="gallery-heading">Gallery</h2>
+
+      <div class="gallery">
+
+        <figure>
+
+          <img src="Tarthekon%20-%20Prometheus%20blast.jpeg" alt="Tarthekon unleashes the Prometheus blast" loading="lazy">
+
+          <figcaption>Prometheus Blast</figcaption>
+
+        </figure>
+
+        <figure>
+
+          <img src="%20Tarthekon%20-%20tentacle%20rising%20.jpeg" alt="A massive tentacle erupts behind Tarthekon" loading="lazy">
+
+          <figcaption>Tentacle Rising</figcaption>
+
+        </figure>
+
+        <figure>
+
+          <img src="Tarthekon%20Original%20pic%20.jpeg" alt="The original hand-drawn Tarthekon design" loading="lazy">
+
+          <figcaption>Original Artwork</figcaption>
+
+        </figure>
+
+      </div>
+
+    </section>
+
+    <footer>
+
+      <p>Robot Afro Press, 2026 All rights reserved.</p>
+
+    </footer>
+
+  </main>
+
+</body>
+
+</html>
