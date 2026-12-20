@@ -1,1 +1,125 @@
+<!DOCTYPE html>
 
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Tarthekon the Unbound | The RAP Archives</title>
+
+  <meta name="description" content="Tarthekon fought his way out of Tartarus. Now the ancient Titan is building an arsenal of divine relics.">
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      background: #101110;
+
+      color: #f1eee8;
+
+      font: 1rem/1.7 system-ui, sans-serif;
+
+    }
+
+    main {
+
+      max-width: 920px;
+
+      margin: 0 auto;
+
+      padding: 3rem 1.25rem;
+
+    }
+
+    header {
+
+      margin-bottom: 2rem;
+
+    }
+
+    .archive-label {
+
+      margin: 0;
+
+      color: #c9bd99;
+
+      font-size: 0.85rem;
+
+      letter-spacing: 0.1em;
+
+      text-transform: uppercase;
+
+    }
+
+    h1 {
+
+      margin: 0.4rem 0;
+
+      font: bold clamp(2.5rem, 8vw, 5rem)/1.05 Georgia, serif;
+
+    }
+
+    .pronunciation {
+
+      margin: 0;
+
+      color: #d3cbbd;
+
+    }
+
+    figure {
+
+      margin: 0;
+
+    }
+
+    img {
+
+      display: block;
+
+      width: 100%;
+
+      height: auto;
+
+      border-radius: 8px;
+
+    }
+
+    .lead-image {
+
+      max-width: 620px;
+
+      margin: 0 auto;
+
+    }
+
+    .bio {
+
+      max-width: 65ch;
+
+      margin: 2rem auto 3rem;
+
+      font-size: 1.125rem;
+
+    }
+
+    .gallery {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+
+      align-items: start;
+
+      gap: 1
